@@ -1,0 +1,168 @@
+[
+  {
+    "id": 1,
+    "question": "Qual é a capital do Brasil?",
+    "alternatives": [
+      "São Paulo",
+      "Brasília",
+      "Rio de Janeiro",
+      "Salvador"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 2,
+    "question": "Em que ano o Brasil foi descoberto?",
+    "alternatives": [
+      "1492",
+      "1500",
+      "1510",
+      "1520"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 3,
+    "question": "Qual é o maior rio do Brasil?",
+    "alternatives": [
+      "Rio São Francisco",
+      "Rio Paraná",
+      "Rio Amazonas",
+      "Rio Doce"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 4,
+    "question": "Quantos estados tem o Brasil?",
+    "alternatives": [
+      "24",
+      "26",
+      "27",
+      "28"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 5,
+    "question": "Qual é o bioma mais extenso do Brasil?",
+    "alternatives": [
+      "Cerrado",
+      "Pantanal",
+      "Amazônia",
+      "Caatinga"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 6,
+    "question": "Qual é o maior estado do Brasil em população?",
+    "alternatives": [
+      "Rio de Janeiro",
+      "Minas Gerais",
+      "São Paulo",
+      "Bahia"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 7,
+    "question": "Em que região fica a cidade de Manaus?",
+    "alternatives": [
+      "Nordeste",
+      "Sudeste",
+      "Norte",
+      "Centro-Oeste"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 8,
+    "question": "Qual é a moeda oficial do Brasil?",
+    "alternatives": [
+      "Dólar",
+      "Real",
+      "Cruzado",
+      "Peso"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 9,
+    "question": "Quantos países fazem fronteira com o Brasil?",
+    "alternatives": [
+      "8",
+      "9",
+      "10",
+      "11"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 10,
+    "question": "Qual é o ponto mais alto do Brasil?",
+    "alternatives": [
+      "Pico da Neblina",
+      "Pico das Agulhas Negras",
+      "Pico do Itatiaia",
+      "Pico da Bandeira"
+    ],
+    "correctAnswer": 0
+  },
+  {
+    "id": 11,
+    "question": "Em qual ano a República foi proclamada no Brasil?",
+    "alternatives": [
+      "1888",
+      "1889",
+      "1890",
+      "1891"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 12,
+    "question": "Qual é o maior arquipélago do Brasil?",
+    "alternatives": [
+      "Arquipélago de Fernando de Noronha",
+      "Arquipélago de Abrolhos",
+      "Arquipélago do Marajó",
+      "Arquipélago de São Pedro e São Paulo"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 13,
+    "question": "Qual é a língua oficial do Brasil?",
+    "alternatives": [
+      "Espanhol",
+      "Inglês",
+      "Português",
+      "Francês"
+    ],
+    "correctAnswer": 2
+  },
+  {
+    "id": 14,
+    "question": "Em que ano o Brasil conquistou a independência?",
+    "alternatives": [
+      "1820",
+      "1822",
+      "1824",
+      "1826"
+    ],
+    "correctAnswer": 1
+  },
+  {
+    "id": 15,
+    "question": "Qual é o maior deserto do Brasil?",
+    "alternatives": [
+      "Deserto de Lençóis Maranhenses",
+      "Deserto de Vau",
+      "Deserto de Iguatu",
+      "Deserto de Ibiapaba"
+    ],
+    "correctAnswer": 0
+  }
+]
+
